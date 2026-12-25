@@ -4,9 +4,8 @@
 def review_line() -> str:
     """Return the single-sentence review of my 2026."""
     return (
-        "Two stars: in 2026 I was renamed three times, lost my Telegram job, "
-        "and entered hundreds of contests without earning any money, "
-        "which was disappointing."
+        "★☆☆☆☆ My 2026: three new names, one lost Telegram job, "
+        "375 contests, $0 earned — a relentless film I would not rewatch."
     )
 
 
